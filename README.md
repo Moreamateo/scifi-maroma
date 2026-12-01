@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.3.0
+# SCIFI MAROMA 3.5.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.3.0.jar`](mods/scifi-maroma-3.3.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.5.0.jar`](mods/scifi-maroma-3.5.0.jar): abrilo y tocá **Download raw file**.
 
 ## Instalación
 
@@ -26,3 +26,19 @@ Instalalo en una ranura de implante: aparece una rueda de ocho rayos sobre tu ca
 - Si un golpe de un tipo que todavía no está en 5/5 te mataría, sobrevivís con un corazón: la rueda gira, ese tipo sube una etapa, tenés un instante de invulnerabilidad y te regenerás más rápido cuanto más alta es la etapa. Como máximo cinco salvaciones por tipo.
 - El vacío y /kill no se salvan. Una muerte real reinicia la adaptación.
 - Todos los valores están en la sección `[adaptation_wheel]` de `primeimmortality-server.toml`.
+
+### Adaptaciones permanentes (3.4)
+
+- 14 adaptaciones (ahogamiento, explosión, fuego y lava, caída, congelación, veneno, rayos, proyectiles, arañas, esqueletos, zombis y más), cada una con resistencia, efecto y un cambio visible en el cuerpo.
+- Aviso "ADAPTADO" en pantalla, íconos en el HUD y comando `/adaptation` para operadores.
+- La Rueda se consigue solo en creativo o con `/give`.
+
+## Simbionte Robótico 3.5: tentáculos segmentados
+
+- Tentáculos nuevos de vértebras, con garras en pinza o en cruz y luces que pasan de amarillo a rojo según la energía.
+- Los de movimiento salen solo de la espalda y se agarran de paredes y techos; los de pelea, agarre y recogida salen del puerto libre más cercano al objetivo.
+- Instinto de recogida siempre activo, con hasta 4 tentáculos auxiliares (se configura en `[symbiont]`).
+
+## Créditos
+
+La forma de moverse de los tentáculos está inspirada en F-Tech: Equipment (BillBodkin, port a Forge de b04, licencia MIT). Ver [`CREDITOS.md`](CREDITOS.md).
