@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.6.0
+# SCIFI MAROMA 3.7.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.6.0.jar`](mods/scifi-maroma-3.6.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.7.0.jar`](mods/scifi-maroma-3.7.0.jar): abrilo y tocá **Download raw file**.
 
 ## Instalación
 
@@ -17,6 +17,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **B:** menú radial de capacidades.
 - **H:** acción de la capacidad resaltada.
 - **I:** encender/apagar el Núcleo de Infinito Espacial (el botón ∞ junto a las ranuras de implantes cambia el modo).
+- **Z:** campo cero del Núcleo Réquiem.
 
 ## Implante Rueda de Adaptación
 
@@ -48,6 +49,18 @@ Un campo que distorsiona el espacio alrededor del cuerpo: flechas, bolas de fueg
 - **Núcleo normal:** usa energía y puede saturarse con muchas amenazas.
 - **Núcleo de Infinito Absoluto:** energía ilimitada.
 - **Recetas:** el normal se fabrica con amatista, ojos de Ender, un fragmento de eco y diamante; el Absoluto, con el núcleo normal, 2 estrellas del Nether y 2 lingotes de netherita.
+
+## Núcleo Réquiem (3.7)
+
+Ninguna agresión llega a tocarte: se anula antes de tener efecto y lo que la causó vuelve a cero.
+
+- **Golpes:** el atacante vuelve a donde estaba hace 1,5 s y pierde el objetivo.
+- **Proyectiles:** desandan su trayectoria y quedan inofensivos.
+- **Explosiones:** nunca ocurren; el creeper vuelve a estar sin encender.
+- **Pociones dañinas:** no se aplican.
+- **Lo que no anula:** caídas, lava, ahogo, el vacío ni `/kill`.
+- **Modos:** pasivo automático, con enfriamiento de 10 s, y campo cero manual con la tecla Z (5 s, radio de 8 bloques, enfriamiento de 60 s).
+- **Receta:** estrella del Nether, 2 bloques de oro, tótem de la inmortalidad y reloj.
 
 ## Créditos
 
