@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.7.0
+# SCIFI MAROMA 3.7.1
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.7.0.jar`](mods/scifi-maroma-3.7.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.7.1.jar`](mods/scifi-maroma-3.7.1.jar): abrilo y tocá **Download raw file**.
 
 ## Instalación
 
@@ -61,6 +61,7 @@ Ninguna agresión llega a tocarte: se anula antes de tener efecto y lo que la ca
 - **Lo que no anula:** caídas, lava, ahogo, el vacío ni `/kill`.
 - **Modos:** pasivo automático, con enfriamiento de 10 s, y campo cero manual con la tecla Z (5 s, radio de 8 bloques, enfriamiento de 60 s).
 - **Receta:** estrella del Nether, 2 bloques de oro, tótem de la inmortalidad y reloj.
+- **Núcleo Réquiem Absoluto (3.7.1):** la misma habilidad, sin enfriamientos: anula todas las agresiones y el campo cero se reabre al instante. Se fabrica con el Núcleo Réquiem, 2 estrellas del Nether y 2 lingotes de netherita.
 
 ## Créditos
 
