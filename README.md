@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.5.0
+# SCIFI MAROMA 3.6.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.5.0.jar`](mods/scifi-maroma-3.5.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.6.0.jar`](mods/scifi-maroma-3.6.0.jar): abrilo y tocá **Download raw file**.
 
 ## Instalación
 
@@ -16,6 +16,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **R / V / G:** controles del Simbionte Robótico (V: modo Octopus, G: domo).
 - **B:** menú radial de capacidades.
 - **H:** acción de la capacidad resaltada.
+- **I:** encender/apagar el Núcleo de Infinito Espacial (el botón ∞ junto a las ranuras de implantes cambia el modo).
 
 ## Implante Rueda de Adaptación
 
@@ -38,6 +39,15 @@ Instalalo en una ranura de implante: aparece una rueda de ocho rayos sobre tu ca
 - Tentáculos nuevos de vértebras, con garras en pinza o en cruz y luces que pasan de amarillo a rojo según la energía.
 - Los de movimiento salen solo de la espalda y se agarran de paredes y techos; los de pelea, agarre y recogida salen del puerto libre más cercano al objetivo.
 - Instinto de recogida siempre activo, con hasta 4 tentáculos auxiliares (se configura en `[symbiont]`).
+
+## Núcleo de Infinito Espacial (3.6)
+
+Un campo que distorsiona el espacio alrededor del cuerpo: flechas, bolas de fuego y criaturas hostiles pierden velocidad al acercarse y se detienen antes de tocarte. Los proyectiles quedan suspendidos en el aire, las explosiones externas no te dañan ni te empujan, y los ítems, la experiencia, las mascotas y tus propios proyectiles pasan sin problema. No protege del fuego, la lava, el veneno, el ahogo, el hambre, las caídas ni el vacío.
+
+- **Modos:** Automático, Permanente, Apagado (con protocolo de emergencia) y Deshabilitado.
+- **Núcleo normal:** usa energía y puede saturarse con muchas amenazas.
+- **Núcleo de Infinito Absoluto:** energía ilimitada.
+- **Recetas:** el normal se fabrica con amatista, ojos de Ender, un fragmento de eco y diamante; el Absoluto, con el núcleo normal, 2 estrellas del Nether y 2 lingotes de netherita.
 
 ## Créditos
 
