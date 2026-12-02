@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.7.1
+# SCIFI MAROMA 3.8.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.7.1.jar`](mods/scifi-maroma-3.7.1.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.8.0.jar`](mods/scifi-maroma-3.8.0.jar): abrilo y tocá **Download raw file**.
 
 ## Instalación
 
@@ -18,6 +18,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **H:** acción de la capacidad resaltada.
 - **I:** encender/apagar el Núcleo de Infinito Espacial (el botón ∞ junto a las ranuras de implantes cambia el modo).
 - **Z:** campo cero del Núcleo Réquiem.
+- **J / K / N:** Arena Viviente (J: armadura, mantener K: esfera, N: ataúd y, con el objetivo atrapado, funeral).
 
 ## Implante Rueda de Adaptación
 
@@ -62,6 +63,19 @@ Ninguna agresión llega a tocarte: se anula antes de tener efecto y lo que la ca
 - **Modos:** pasivo automático, con enfriamiento de 10 s, y campo cero manual con la tecla Z (5 s, radio de 8 bloques, enfriamiento de 60 s).
 - **Receta:** estrella del Nether, 2 bloques de oro, tótem de la inmortalidad y reloj.
 - **Núcleo Réquiem Absoluto (3.7.1):** la misma habilidad, sin enfriamientos: anula todas las agresiones y el campo cero se reabre al instante. Se fabrica con el Núcleo Réquiem, 2 estrellas del Nether y 2 lingotes de netherita.
+
+## Arena Viviente (3.8)
+
+Arena que sale de una calabaza en la espalda y te defiende sola.
+
+- **Escudo automático:** bloquea golpes, proyectiles y explosiones desde cualquier ángulo, sin tocar teclas. Un golpe bloqueado no cuenta como daño.
+- **Armadura (J):** reduce el daño que pase el escudo; se agrieta por partes y la parte rota se cae.
+- **Esfera (mantener K):** cúpula cerrada; mientras está cerrada no te movés ni atacás.
+- **Ataúd (N):** la arena viaja hacia el objetivo y lo inmoviliza; se puede esquivar mientras viaja. Con el objetivo atrapado, **N** hace el funeral: lo comprime y estalla en arena, sin gore.
+- **Arena Viviente:** reserva de 100 que se recarga rápido sobre arena. Los golpes muy fuertes la atraviesan en parte, mojada rinde menos y el ataúd llega a 12 bloques, con 15 s de enfriamiento.
+- **Arena Viviente Infinita:** sin reserva ni enfriamientos, escudo impenetrable, armadura que se regenera, esfera irrompible, el agua no la afecta y el ataúd atrapa hasta 5 objetivos a 24 bloques. El servidor la puede deshabilitar.
+- **Límites:** a los jefes solo los frena; PvP configurable; no se pueden instalar las dos juntas; nunca intercepta `/kill` ni el vacío.
+- **Configuración:** sección `[living_sand]` del servidor; en el cliente se pueden bajar las partículas, quitar la sacudida de cámara y reducir los destellos.
 
 ## Créditos
 
