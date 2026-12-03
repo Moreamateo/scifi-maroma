@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.9.0
+# SCIFI MAROMA 3.10.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.9.0.jar`](mods/scifi-maroma-3.9.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.10.0.jar`](mods/scifi-maroma-3.10.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -22,6 +22,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **Z:** campo cero del Núcleo Réquiem.
 - **U / Y / O:** Instinto Supremo (U: encender/apagar, Y: ráfaga, O: desplazamiento; Y y O solo en Dominado).
 - **J / K / N:** Arena Viviente (J: armadura, mantener K: esfera, N: ataúd y, con el objetivo atrapado, funeral).
+- **M / P:** Eclipse Fásico (M: entrar o salir de fase, P: Llama del Vacío).
 
 ## Implante Rueda de Adaptación
 
@@ -94,6 +95,20 @@ El cuerpo esquiva solo los golpes y los proyectiles, con animaciones según de d
   - El servidor la puede deshabilitar.
 - **Efectos:** aura azulada o blanca plateada, ojos y pelo plateados, imágenes residuales, ondas de impacto y una explosión de luz al transformarse.
 - **Lo que no esquiva:** caídas, ahogo, fuego, explosiones, `/kill` ni el vacío.
+
+## Eclipse Fásico (3.10)
+
+Implante de fase y vacío: los ataques y las paredes te atraviesan, un campo invisible devuelve lo que te toca y una llama negra quema lo que mirás.
+
+- **Fase (M):** golpes, proyectiles y explosiones te atraviesan, y podés cruzar paredes de hasta 5 bloques si del otro lado hay lugar seguro. Nunca te asfixiás: si la fase termina dentro de un bloque, salís al hueco libre más cercano. En fase no podés pegar.
+- **Llama del Vacío (P):** fuego negro hasta 32 bloques que quema 8 s, también en jefes, y el agua no la apaga. A un mob común con poca vida se lo traga una grieta en espiral. No prende bloques.
+- **Campo de Inversión (pasivo):** los proyectiles vuelven a quien los disparó, los golpes empujan al atacante y le devuelven parte del daño, las explosiones se desvían y anula caídas, fuego, lava y ahogo. Un ataque devuelto no se vuelve a devolver.
+- **Fusión:** cada ataque que te atraviesa o que devolvés carga la próxima llama (hasta +125%).
+- **Eclipse Fásico:** energía 100, fase de 15 s con 20 s de recarga, llama a un objetivo.
+- **Eclipse Fásico Absoluto:** energía infinita, fase sin límite, campo siempre encendido, llama en área de 6 bloques y halo de eclipse. El servidor la puede deshabilitar.
+- **Recetas:** el normal con obsidiana, obsidiana llorosa, fragmento de eco y perla de Ender; el Absoluto con el normal, 2 estrellas del Nether y 2 lingotes de netherita. No se pueden instalar los dos juntos.
+- **Lo que no cancela:** `/kill` ni el vacío.
+- **Configuración:** sección `[phase_eclipse]` del servidor y del cliente.
 
 ## Créditos
 
