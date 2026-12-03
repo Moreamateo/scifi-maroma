@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.10.0
+# SCIFI MAROMA 3.11.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.10.0.jar`](mods/scifi-maroma-3.10.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.11.0.jar`](mods/scifi-maroma-3.11.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -23,6 +23,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **U / Y / O:** Instinto Supremo (U: encender/apagar, Y: ráfaga, O: desplazamiento; Y y O solo en Dominado).
 - **J / K / N:** Arena Viviente (J: armadura, mantener K: esfera, N: ataúd y, con el objetivo atrapado, funeral).
 - **M / P:** Eclipse Fásico (M: entrar o salir de fase, P: Llama del Vacío).
+- **º / Alt izquierdo / X:** Implante Absoluto (º: ascender o descender, mantener 3 s: etapa Absoluta; mantener Alt: rueda de poderes; X: usar el poder elegido; Shift+X: cambiar de modo).
 
 ## Implante Rueda de Adaptación
 
@@ -109,6 +110,43 @@ Implante de fase y vacío: los ataques y las paredes te atraviesan, un campo inv
 - **Recetas:** el normal con obsidiana, obsidiana llorosa, fragmento de eco y perla de Ender; el Absoluto con el normal, 2 estrellas del Nether y 2 lingotes de netherita. No se pueden instalar los dos juntos.
 - **Lo que no cancela:** `/kill` ni el vacío.
 - **Configuración:** sección `[phase_eclipse]` del servidor y del cliente.
+
+## Implante Absoluto (3.11)
+
+Implante divino con tres etapas y una rueda de poderes. Funciona con **Fe**, que se gana meditando (quieto, agachado o flotando), peleando y recibiendo daño.
+
+- **Etapas:**
+  - **Despierto:** al instalarlo.
+  - **Ascendido:** un toque de `º`. Da vuelo y presencia dorada.
+  - **Absoluto:** desde Ascendido, mantener `º` 3 s. Hay una transformación, y aparecen corona, alas de luz, anillos y cuerpo cósmico.
+  - Un toque de `º` baja una etapa.
+- **Rueda (mantener Alt izquierdo):** diez categorías.
+  - Clic para elegir, clic derecho para cambiar el modo.
+  - `1`–`9` para los accesos rápidos y `L` para la biblioteca de habilidades copiadas.
+- **Poderes por categoría:**
+  - **Defensa:** Intocable y Adaptación divina.
+  - **Creación:** Génesis, y Reescritura con vista previa y deshacer.
+  - **Destrucción:** Juicio, Singularidad y Colapso celestial.
+  - **Espacio:** Omnipresencia (marcas y portales), Reino propio y Manifestación astral.
+  - **Tiempo:** Tiempo detenido y Rebobinado.
+  - **Mente:** Ojo del Absoluto (copia habilidades de las criaturas), Omnisciencia, Mandato, Edicto e Inteligencia divina.
+  - **Gravedad:** Telequinesis, gravedad y Ascenso forzado.
+  - **Invocación:** Ejército celestial.
+  - **Supervivencia:** Resurrección y Escape automático.
+- **Absoluto:** Fe 100, con recargas.
+- **Absoluto Infinito:** Fe ilimitada, sin recargas, más alcance y más guardianes.
+- **Reglas:**
+  - No cambia bloques protegidos ni contenedores.
+  - Por defecto no afecta a otros jugadores.
+  - El rebobinado nunca duplica ítems.
+  - La presencia se dibuja encima de la skin, sin reemplazarla.
+- **Recetas:**
+  - **Absoluto:** 4 estrellas del Nether, 2 bloques de oro, faro y ojo de Ender.
+  - **Absoluto Infinito:** el Absoluto, 4 estrellas del Nether y 4 fragmentos de eco.
+  - No se pueden instalar los dos juntos.
+- **Lo que no cancela:** `/kill` ni el vacío.
+- **Copia de habilidades de otros mods:** necesita un adaptador; sin él, no se copian.
+- **Configuración:** secciones `[absolute]` y `[absolute_abilities]` del servidor, y `[absolute]` del cliente.
 
 ## Créditos
 
