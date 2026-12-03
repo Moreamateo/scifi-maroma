@@ -1,14 +1,16 @@
-# SCIFI MAROMA 3.8.0
+# SCIFI MAROMA 3.9.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.8.0.jar`](mods/scifi-maroma-3.8.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.9.0.jar`](mods/scifi-maroma-3.9.0.jar): abrilo y tocá **Download raw file**.
+
+**Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
 ## Instalación
 
-1. Copiá el `.jar` a la carpeta `mods` de tu Minecraft 1.20.1 con Forge.
+1. Copiá el `.jar` (y Player Animator) a la carpeta `mods` de tu Minecraft 1.20.1 con Forge.
 2. Borrá de esa carpeta cualquier versión anterior (`scifi-maroma-3.x` o `primeimmortality-2.x`): comparten el mismo mod id y Forge no arranca con las dos.
 
 ## Teclas
@@ -18,6 +20,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **H:** acción de la capacidad resaltada.
 - **I:** encender/apagar el Núcleo de Infinito Espacial (el botón ∞ junto a las ranuras de implantes cambia el modo).
 - **Z:** campo cero del Núcleo Réquiem.
+- **U / Y / O:** Instinto Supremo (U: encender/apagar, Y: ráfaga, O: desplazamiento; Y y O solo en Dominado).
 - **J / K / N:** Arena Viviente (J: armadura, mantener K: esfera, N: ataúd y, con el objetivo atrapado, funeral).
 
 ## Implante Rueda de Adaptación
@@ -76,6 +79,21 @@ Arena que sale de una calabaza en la espalda y te defiende sola.
 - **Arena Viviente Infinita:** sin reserva ni enfriamientos, escudo impenetrable, armadura que se regenera, esfera irrompible, el agua no la afecta y el ataúd atrapa hasta 5 objetivos a 24 bloques. El servidor la puede deshabilitar.
 - **Límites:** a los jefes solo los frena; PvP configurable; no se pueden instalar las dos juntas; nunca intercepta `/kill` ni el vacío.
 - **Configuración:** sección `[living_sand]` del servidor; en el cliente se pueden bajar las partículas, quitar la sacudida de cámara y reducir los destellos.
+
+## Instinto Supremo (3.9)
+
+El cuerpo esquiva solo los golpes y los proyectiles, con animaciones según de dónde viene el ataque (pasos laterales, inclinarse hacia atrás, agacharse, salto hacia atrás, giro y cadena contra la lluvia de flechas). Solo te mueve a un lugar seguro: nunca a bloques, lava ni precipicios.
+
+- **Instinto Supremo:**
+  - Señal: 70% de esquive y más velocidad.
+  - Con la Calma llena pasa a Dominado: 95%, contraataque, más fuerza, ráfaga (Y) y desplazamiento (O).
+  - Gasta resistencia; si se acaba quedás agotado 10 s, y hay 60 s de enfriamiento.
+- **Instinto Supremo Infinito:**
+  - Siempre en Dominado: esquiva todo, incluso golpes simultáneos y por la espalda.
+  - Sin resistencia ni enfriamientos.
+  - El servidor la puede deshabilitar.
+- **Efectos:** aura azulada o blanca plateada, ojos y pelo plateados, imágenes residuales, ondas de impacto y una explosión de luz al transformarse.
+- **Lo que no esquiva:** caídas, ahogo, fuego, explosiones, `/kill` ni el vacío.
 
 ## Créditos
 
