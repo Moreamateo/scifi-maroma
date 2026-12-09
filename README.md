@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.11.0
+# SCIFI MAROMA 3.12.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.11.0.jar`](mods/scifi-maroma-3.11.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.12.0.jar`](mods/scifi-maroma-3.12.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -23,7 +23,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **U / Y / O:** Instinto Supremo (U: encender/apagar, Y: ráfaga, O: desplazamiento; Y y O solo en Dominado).
 - **J / K / N:** Arena Viviente (J: armadura, mantener K: esfera, N: ataúd y, con el objetivo atrapado, funeral).
 - **M / P:** Eclipse Fásico (M: entrar o salir de fase, P: Llama del Vacío).
-- **º / Alt izquierdo / X:** Implante Absoluto (º: ascender o descender, mantener 3 s: etapa Absoluta; mantener Alt: rueda de poderes; X: usar el poder elegido; Shift+X: cambiar de modo).
+- **º / Alt izquierdo / X:** Implante Absoluto (º: ascender o descender, mantener 3 s: etapa Absoluta; mantener Alt: rueda de poderes; X: usar el poder elegido; Shift+X: cambiar de modo; Esc o Enter: saltar la cinemática de transformación).
 
 ## Implante Rueda de Adaptación
 
@@ -147,6 +147,16 @@ Implante divino con tres etapas y una rueda de poderes. Funciona con **Fe**, que
 - **Lo que no cancela:** `/kill` ni el vacío.
 - **Copia de habilidades de otros mods:** necesita un adaptador; sin él, no se copian.
 - **Configuración:** secciones `[absolute]` y `[absolute_abilities]` del servidor, y `[absolute]` del cliente.
+
+### Novedades del Absoluto (3.12)
+
+- **Cuerpo animado:** respiración y postura según la etapa, inclinación al correr, brazos abiertos al caer, rodillas que ceden al aterrizar, respingo al recibir daño y un golpe con la palma abierta al atacar en Ascendido y Absoluto.
+- **Modelos 3D:** halo, corona, alas articuladas con plumas, fragmentos en órbita y una rueda de adaptación dorada que avanza un radio con cada adaptación.
+- **Efectos de movimiento:** sellos dorados en cada paso, anillos al aterrizar y despegar, estelas al correr y volar, y sus sonidos.
+- **Transiciones cinemáticas:**
+  - Al ascender, trascender y descender caen rayos ramificados, se levantan columnas de luz y se expanden ondas de choque, y los ve todo el que mira.
+  - Quien se transforma ve una cámara que orbita su cuerpo, con franjas negras y el título de la etapa. **Esc** o **Enter** la saltan sin cancelar la transformación.
+- **Opciones del cliente nuevas** (`[absolute]` en la configuración del cliente): `motion`, `movementEffects`, `movementSounds`, `cinematic` y `transformEffects`.
 
 ## Créditos
 
