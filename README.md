@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.12.0
+# SCIFI MAROMA 3.13.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.12.0.jar`](mods/scifi-maroma-3.12.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.13.0.jar`](mods/scifi-maroma-3.13.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -24,6 +24,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **J / K / N:** Arena Viviente (J: armadura, mantener K: esfera, N: ataúd y, con el objetivo atrapado, funeral).
 - **M / P:** Eclipse Fásico (M: entrar o salir de fase, P: Llama del Vacío).
 - **º / Alt izquierdo / X:** Implante Absoluto (º: ascender o descender, mantener 3 s: etapa Absoluta; mantener Alt: rueda de poderes; X: usar el poder elegido; Shift+X: cambiar de modo; Esc o Enter: saltar la cinemática de transformación).
+- **C / , / . / ;:** Bio-Dial (mantener C: dial de formas; tocar C: volver a la normalidad; `,` y `.`: habilidades 1 y 2; mantener `;` (la Ñ en teclado español): escaneo de ADN).
 
 ## Implante Rueda de Adaptación
 
@@ -157,6 +158,19 @@ Implante divino con tres etapas y una rueda de poderes. Funciona con **Fe**, que
   - Al ascender, trascender y descender caen rayos ramificados, se levantan columnas de luz y se expanden ondas de choque, y los ve todo el que mira.
   - Quien se transforma ve una cámara que orbita su cuerpo, con franjas negras y el título de la etapa. **Esc** o **Enter** la saltan sin cancelar la transformación.
 - **Opciones del cliente nuevas** (`[absolute]` en la configuración del cliente): `motion`, `movementEffects`, `movementSounds`, `cinematic` y `transformEffects`.
+
+## Bio-Dial y Control Maestro (3.13)
+
+Dispositivo de muñeca que te transforma en 10 formas alienígenas. Se coloca en una ranura de implante, y solo se permite uno por jugador.
+
+- **Bio-Dial:** 4 hierro, 2 tinte lima, 2 redstone y 1 diamante, con el diamante en el centro. Transforma durante 3 min, con una recarga proporcional al tiempo usado (máximo 60 s).
+- **Control Maestro:** el Bio-Dial en el centro, con 4 lingotes de netherita, 2 bloques de esmeralda y 2 estrellas del Nether. Sin límite de tiempo ni recarga, con todas las formas, y cambia de forma directamente.
+- **Formas:**
+  - Flamox, Terranix y Shocker vienen desbloqueadas.
+  - Krystar, Aquarax, Infernix, Virus, Leviton, Megatank y Pixelax se desbloquean escaneando el ADN de una criatura: shulker, guardián, enderman, araña de cueva, vex, gólem de hierro y endermite.
+- **Cada forma** tiene su modelo 3D animado, refinado en Blockbench, con partes que brillan. También tiene 2 habilidades, pasivas y una debilidad.
+- **Al transformarte:** dial holográfico, destello, anillos de energía, sonidos propios y HUD con tiempo y enfriamientos. En los últimos 10 s hay cuenta atrás y pitidos.
+- **Configuración:** las formas son datos en `data/primeimmortality/aliens`, así que un datapack las puede cambiar. Las opciones están en la configuración del servidor y del cliente.
 
 ## Créditos
 
