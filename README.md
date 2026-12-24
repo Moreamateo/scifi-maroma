@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.13.0
+# SCIFI MAROMA 3.14.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.13.0.jar`](mods/scifi-maroma-3.13.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.14.0.jar`](mods/scifi-maroma-3.14.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -171,6 +171,10 @@ Dispositivo de muñeca que te transforma en 10 formas alienígenas. Se coloca en
 - **Cada forma** tiene su modelo 3D animado, refinado en Blockbench, con partes que brillan. También tiene 2 habilidades, pasivas y una debilidad.
 - **Al transformarte:** dial holográfico, destello, anillos de energía, sonidos propios y HUD con tiempo y enfriamientos. En los últimos 10 s hay cuenta atrás y pitidos.
 - **Configuración:** las formas son datos en `data/primeimmortality/aliens`, así que un datapack las puede cambiar. Las opciones están en la configuración del servidor y del cliente.
+
+## Más ranuras de implantes (3.14)
+
+Hay **12 ranuras IMPLANTES** en lugar de 4, en 3 páginas de cuatro. El inventario mide lo mismo. Se cambia de página con el botón `‹1›` o con la rueda del mouse sobre las ranuras. Los implantes de mundos anteriores quedan en la página 1.
 
 ## Créditos
 
