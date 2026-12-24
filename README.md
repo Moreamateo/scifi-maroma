@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.14.0
+# SCIFI MAROMA 3.15.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.14.0.jar`](mods/scifi-maroma-3.14.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.15.0.jar`](mods/scifi-maroma-3.15.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -25,6 +25,8 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 - **M / P:** Eclipse Fásico (M: entrar o salir de fase, P: Llama del Vacío).
 - **º / Alt izquierdo / X:** Implante Absoluto (º: ascender o descender, mantener 3 s: etapa Absoluta; mantener Alt: rueda de poderes; X: usar el poder elegido; Shift+X: cambiar de modo; Esc o Enter: saltar la cinemática de transformación).
 - **C / , / . / ;:** Bio-Dial (mantener C: dial de formas; tocar C: volver a la normalidad; `,` y `.`: habilidades 1 y 2; mantener `;` (la Ñ en teclado español): escaneo de ADN).
+- **[:** Regeneración Prime (reformarte cuando sos un charco).
+- **]:** pistola de portales (cerrar el portal al que apuntás; agachado + `]`: cerrar todos).
 
 ## Implante Rueda de Adaptación
 
@@ -175,6 +177,25 @@ Dispositivo de muñeca que te transforma en 10 formas alienígenas. Se coloca en
 ## Más ranuras de implantes (3.14)
 
 Hay **12 ranuras IMPLANTES** en lugar de 4, en 3 páginas de cuatro. El inventario mide lo mismo. Se cambia de página con el botón `‹1›` o con la rueda del mouse sobre las ranuras. Los implantes de mundos anteriores quedan en la página 1.
+
+## Regeneración Prime (3.15)
+
+El implante de Rick Prime, sólo en versión infinita. Según la fuerza del golpe se desprende una parte del cuerpo, dos, estalla todo o quedás hecho un charco de sangre que se mueve. Vuelve a crecer a la vista: tentáculos, hueso, carne y tu propia piel. La cabeza vuelve volando y la armadura encaja pieza por pieza.
+
+- **Charco:** apretá `[` para reformarte; si no, pasa solo a los 10 segundos.
+- **Prioridad:** con este implante puesto, las otras regeneraciones no actúan sobre ese golpe.
+- **Receta:** 4 lingotes de netherita, aliento de dragón, 2 implantes de Rick, Regeneración Molecular Absoluta y estrella del Nether.
+- **Configuración:** límites de daño y tiempos en el servidor; color de la sangre y modo con menos sangre en el cliente.
+
+## Pistola de portales de Rick Prime (3.15)
+
+- **Clic derecho:** dispara un portal a la pared, el piso o el techo. El segundo disparo lo enlaza con el primero.
+- **Agachado + clic derecho:** menú con coordenadas, dimensión, lugares guardados e historial.
+- **Cruce:** es de ida y vuelta para jugadores, criaturas, ítems y proyectiles, y conserva la velocidad. Los jefes no cruzan.
+- **Seguridad:** si el destino no tiene un lugar seguro cerca, no se abre nada. Hay hasta 4 pares por jugador, y se cierran cuando su dueño se desconecta.
+- **Receta:** 4 lingotes de netherita, 2 ojos de ender, cristal del End, estrella del Nether y fragmento de eco.
+
+Servidor y clientes tienen que usar la 3.15.
 
 ## Créditos
 
