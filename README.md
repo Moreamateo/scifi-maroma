@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.15.0
+# SCIFI MAROMA 3.16.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.15.0.jar`](mods/scifi-maroma-3.15.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.16.0.jar`](mods/scifi-maroma-3.16.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -17,7 +17,7 @@ Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 - **R / V / G:** controles del Simbionte Robótico (V: modo Octopus, G: domo).
 - **B:** menú radial de capacidades.
-- **H:** acción de la capacidad resaltada.
+- **H:** acción de la capacidad resaltada (con una criatura agarrada: un toque la apoya, mantener carga el lanzamiento).
 - **I:** encender/apagar el Núcleo de Infinito Espacial (el botón ∞ junto a las ranuras de implantes cambia el modo).
 - **Z:** campo cero del Núcleo Réquiem.
 - **U / Y / O:** Instinto Supremo (U: encender/apagar, Y: ráfaga, O: desplazamiento; Y y O solo en Dominado).
@@ -45,6 +45,8 @@ Instalalo en una ranura de implante: aparece una rueda de ocho rayos sobre tu ca
 - La Rueda se consigue solo en creativo o con `/give`.
 
 ## Simbionte Robótico 3.5: tentáculos segmentados
+
+Desde la 3.16 este es el cuerpo "Vertebrado", opcional; el nuevo, de cables, se describe más abajo.
 
 - Tentáculos nuevos de vértebras, con garras en pinza o en cruz y luces que pasan de amarillo a rojo según la energía.
 - Los de movimiento salen solo de la espalda y se agarran de paredes y techos; los de pelea, agarre y recogida salen del puerto libre más cercano al objetivo.
@@ -195,7 +197,18 @@ El implante de Rick Prime, sólo en versión infinita. Según la fuerza del golp
 - **Seguridad:** si el destino no tiene un lugar seguro cerca, no se abre nada. Hay hasta 4 pares por jugador, y se cierran cuando su dueño se desconecta.
 - **Receta:** 4 lingotes de netherita, 2 ojos de ender, cristal del End, estrella del Nether y fragmento de eco.
 
-Servidor y clientes tienen que usar la 3.15.
+## Simbionte Robótico de cables (3.16)
+
+El Simbionte normal y el Ilimitado cambian de aspecto y de movimiento: cables finos y casi negros que salen de la espalda, sin mochila.
+
+- **Salida del cuerpo:** la piel se abre, el cable crece desde adentro y al guardarse no queda nada a la vista. El modelo anterior sigue como cuerpo "Vertebrado" en la personalización.
+- **Punta según la tarea:** garra, taladro, cuchilla o tu propia arma, garra de agarre y pinza de recogida.
+- **Deslizarse (modo V):** mantené salto cerca de una pared, piso o techo y los cables te llevan hacia donde mirás y caminás. Agachate para soltarte.
+- **Lanzamiento cargado (H):** un toque apoya a la criatura; mantener carga la fuerza y al soltar la lanza.
+- **Poda (menú B, apagada por defecto):** corta pasto, flores y hojas delante tuyo, sin tocar cultivos ni brotes.
+- **Mundos anteriores:** se conservan el implante, la energía y la personalización.
+
+Servidor y clientes tienen que usar la 3.16.
 
 ## Créditos
 
