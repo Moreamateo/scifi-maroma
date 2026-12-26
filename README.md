@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.16.0
+# SCIFI MAROMA 3.17.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.16.0.jar`](mods/scifi-maroma-3.16.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.17.0.jar`](mods/scifi-maroma-3.17.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -208,7 +208,27 @@ El Simbionte normal y el Ilimitado cambian de aspecto y de movimiento: cables fi
 - **Poda (menú B, apagada por defecto):** corta pasto, flores y hojas delante tuyo, sin tocar cultivos ni brotes.
 - **Mundos anteriores:** se conservan el implante, la energía y la personalización.
 
-Servidor y clientes tienen que usar la 3.16.
+## Martillo del Trueno (3.17)
+
+No es un implante: es un objeto de mano que solo puede usar quien es digno.
+
+- **Dignidad:** `/digno dar|quitar|ver <jugador>` (también `/worthy`), con permiso de operador. A quien no es digno se le cae y no puede levantarlo.
+- **Conseguirlo:** pestaña SCIFI MAROMA del creativo, o receta con 4 lingotes de netherita, bloque de hierro, estrella del Nether y pararrayos.
+- **Armadura asgardiana:** se forma pieza por pieza al sostenerlo, con casco alado y capa roja. No toca tu armadura real.
+- **En el suelo:** cae como modelo 3D, se clava y agrieta el piso. Nunca es un ítem flotando y nada lo destruye.
+- **Llamado:** vuelve desde cualquier lugar, incluso un cofre, el vacío u otra dimensión, rompiendo la barrera entre dimensiones.
+
+| Acción | Control |
+|---|---|
+| Golpear | Clic izquierdo |
+| Lanzarlo | Toque de clic derecho |
+| Rayo dirigido | Mantener clic derecho |
+| Golpe sísmico | Agachado + clic derecho |
+| Volar | Saltar, volver a saltar en el aire y mantener |
+| Tormenta | `\` (tecla `}` en teclado latinoamericano) |
+| Llamarlo | `'` (tecla `{` en teclado latinoamericano) |
+
+Servidor y clientes tienen que usar la 3.17.
 
 ## Créditos
 
