@@ -1,10 +1,10 @@
-# SCIFI MAROMA 3.17.0
+# SCIFI MAROMA 3.18.0
 
 Mod para **Minecraft 1.20.1 con Forge** (mod id `primeimmortality`).
 
 ## Descarga
 
-[`mods/scifi-maroma-3.17.0.jar`](mods/scifi-maroma-3.17.0.jar): abrilo y tocá **Download raw file**.
+[`mods/scifi-maroma-3.18.0.jar`](mods/scifi-maroma-3.18.0.jar): abrilo y tocá **Download raw file**.
 
 **Desde la 3.9 hace falta Player Animator en cada cliente:** `player-animation-lib-forge-1.0.2-rc1+1.20.jar` (mod de KosmX, licencia MIT, se descarga de CurseForge o Modrinth como "Player Animator", versión para Forge 1.20.1). El servidor dedicado no lo necesita.
 
@@ -221,14 +221,31 @@ No es un implante: es un objeto de mano que solo puede usar quien es digno.
 | Acción | Control |
 |---|---|
 | Golpear | Clic izquierdo |
-| Lanzarlo | Toque de clic derecho |
+| Lanzarlo (según el modo elegido) | Toque de clic derecho |
 | Rayo dirigido | Mantener clic derecho |
 | Golpe sísmico | Agachado + clic derecho |
 | Volar | Saltar, volver a saltar en el aire y mantener |
 | Tormenta | `\` (tecla `}` en teclado latinoamericano) |
 | Llamarlo | `'` (tecla `{` en teclado latinoamericano) |
 
-Servidor y clientes tienen que usar la 3.17.
+### Novedades del martillo (3.18)
+
+- **Tres formas de lanzarlo:** vuelve solo, se queda donde cae hasta que lo llames, o rompe la barrera y cae en otra dimensión.
+- **Fuerza de Odín:** `/odinforce` (o `/odin force`) la prende y la apaga, con permiso de operador y solo para dignos. Golpes y poderes hacen 2,5 veces más daño; suma 10 corazones, velocidad y regeneración, con rayos y runas dorados.
+- **Vuelo rápido:** unos 48 bloques por segundo.
+- **Armadura a voluntad:** se apaga y se prende sin soltar el martillo, y se puede volar sin ella.
+- **Cinemática:** cámara de cine para ver llegar el martillo, en el mismo mundo o rompiendo dimensiones. Se salta con Espacio.
+- **Corregido:** soltar el vuelo desde muy alto ya no te expulsa de los servidores que no permiten volar.
+
+| Acción | Control |
+|---|---|
+| Cambiar la forma de lanzarlo | Flecha arriba |
+| Elegir la dimensión de destino | Flecha izquierda |
+| Mostrar u ocultar la armadura | Flecha abajo |
+| Llamarlo con cinemática | Flecha derecha |
+| Vuelo rápido | Correr, mientras volás |
+
+Servidor y clientes tienen que usar la 3.18.
 
 ## Créditos
 
